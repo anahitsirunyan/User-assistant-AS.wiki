@@ -2,5 +2,5 @@
 ## Subtitle
 Here is my documentation
 
-|col1|col2|col3|
+|column1|column2|column3|
 |...|...|...
